@@ -4,6 +4,8 @@
 
 [![Portfolio site](https://raw.githubusercontent.com/IVincent67/portfolio/main/public/share.png)](https://ian.geyrozaga.workers.dev)
 
-I have worked in BPO operations since 2018 as an agent, trainer, team lead and analyst. Now I turn scattered workflows into procedures a new hire can follow.
+Analyst / Onboarding Specialist
+
+Six companies since 2018. Agent, trainer, team lead, analyst. Today he turns existing workflows into one standard procedure.
 
 [Portfolio](https://ian.geyrozaga.workers.dev) · [LinkedIn](https://www.linkedin.com/in/ian-vincent-geyrozaga-87a347303)
