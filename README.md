@@ -6,6 +6,6 @@
 
 Analyst / Onboarding Specialist
 
-Six companies since 2018. Agent, trainer, team lead, analyst. Today he turns existing workflows into one standard procedure.
+Call me Vince. I’ve worked at six companies since 2018 as an agent, trainer, team lead and analyst. Today I turn existing workflows into one standard procedure.
 
 [Portfolio](https://ian.geyrozaga.workers.dev) · [LinkedIn](https://www.linkedin.com/in/ian-vincent-geyrozaga-87a347303)
